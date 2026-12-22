@@ -1,3 +1,4 @@
+// Ported from distinctipy's colorblind module, MIT License (see LICENSE-distinctipy).
 package distinctigo
 
 import "math"

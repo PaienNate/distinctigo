@@ -1,6 +1,7 @@
 // Package distinctigo generates visually distinct colors.
 //
-// It is a Go port of the core algorithms of distinctipy. Colors are
+// It is a Go port of distinctipy (https://github.com/alan-turing-institute/distinctipy),
+// which is licensed under the MIT License (see LICENSE-distinctipy). Colors are
 // represented as normalized RGB triples with each component in [0, 1].
 package distinctigo
 
